@@ -1,0 +1,13 @@
+flowchart TD
+    U["Job Seeker / Employer / Admin"] --> F["React.js Frontend"]
+    F -->|"HTTP Request / JSON"| R["REST API"]
+    R --> E["Node.js + Express.js"]
+    E --> C["Routes, Middleware and Controllers"]
+    C --> M["Mongoose Models"]
+    M --> D[("MongoDB Database")]
+    D --> M
+    M --> C
+    C --> E
+    E -->|"HTTP Response / JSON"| R
+    R --> F
+    F --> U

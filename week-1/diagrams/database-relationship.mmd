@@ -1,0 +1,27 @@
+erDiagram
+    USERS ||--o{ JOBS : creates
+    USERS ||--o{ APPLICATIONS : submits
+    JOBS ||--o{ APPLICATIONS : receives
+
+    USERS {
+        ObjectId _id PK
+        string name
+        string email UK
+        string password
+        string role
+    }
+    JOBS {
+        ObjectId _id PK
+        string title
+        string type
+        string location
+        string status
+        ObjectId employer FK
+    }
+    APPLICATIONS {
+        ObjectId _id PK
+        ObjectId job FK
+        ObjectId applicant FK
+        string status
+        date appliedAt
+    }
