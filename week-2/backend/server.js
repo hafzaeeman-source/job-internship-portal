@@ -16,28 +16,42 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// Connect to MongoDB before handling API requests
+app.use(async (req, res, next) => {
+    try {
+        await connectDB();
+        next();
+    } catch (error) {
+        next(error);
+    }
+});
+
 app.get("/", (req, res) => {
     res.send("CareerConnect Backend is Running!");
 });
 
-// Job routes
 app.use("/api/jobs", jobRoutes);
-
-// Authentication routes
 app.use("/api/auth", authRoutes);
 
-// Error handling
 app.use(errorMiddleware);
 
-const PORT = process.env.PORT || 5000;
+// Run local server only during local development
+if (require.main === module) {
+    const PORT = process.env.PORT || 5000;
 
-const startServer = async () => {
-    await connectDB();
-    await seedJobs();
+    const startServer = async () => {
+        await connectDB();
+        await seedJobs();
 
-    app.listen(PORT, () => {
-        console.log(`Server is running on port ${PORT}`);
+        app.listen(PORT, () => {
+            console.log(`Server is running on port ${PORT}`);
+        });
+    };
+
+    startServer().catch((error) => {
+        console.error("Server startup failed:", error.message);
+        process.exit(1);
     });
-};
+}
 
-startServer();
+module.exports = app;
