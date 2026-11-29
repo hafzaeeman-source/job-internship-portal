@@ -1,64 +1,41 @@
-# Week 4 — Deployment, Testing, Documentation & Final Presentation
+# Week 4 – Deployment and Final Documentation
 
-## Final feature and code cleanup
-- [ ] Fix remaining bugs.
-- [ ] Complete missing core features.
-- [ ] Improve the UI and API handling.
-- [ ] Remove debug code.
-- [ ] Clean and organize project files.
+## Project Name
+CareerConnect – Job & Internship Portal
 
-## Production configuration and security
-- [ ] Configure environment variables.
-- [ ] Keep `.env` out of Git using `.gitignore`.
-- [ ] Configure the production API base URL.
-- [ ] Keep database credentials, JWT secrets and API keys private.
-- [ ] Configure hosting environment variables.
+## Overview
+Week 4 focuses on preparing the CareerConnect application for deployment and final submission.
 
-## Deployment
-- [ ] Deploy React frontend.
-- [ ] Deploy Node/Express backend.
-- [ ] Connect the deployed backend to MongoDB Atlas.
-- [ ] Verify frontend-to-backend-to-database integration.
+The application is developed using the MERN stack. The main objective of this week is to make the project available online and verify its functionality in a live environment.
 
-## Final testing
-- [ ] Test desktop layout.
-- [ ] Test mobile layout.
-- [ ] Test forms and navigation.
-- [ ] Test authentication and authorization.
-- [ ] Test main features and CRUD.
-- [ ] Test backend validation and error handling.
-- [ ] Check database data consistency.
+## Objectives
+- Prepare the application for production.
+- Configure frontend and backend deployment.
+- Deploy the frontend using Vercel.
+- Deploy the backend using Render.
+- Connect the deployed application with MongoDB Atlas.
+- Test the live application.
+- Capture screenshots of the deployed project.
+- Prepare final project documentation.
 
-## Documentation
-- [ ] Project overview
-- [ ] Problem statement
-- [ ] Features and user roles
-- [ ] Technology stack
-- [ ] System architecture
-- [ ] Database structure
-- [ ] API documentation
-- [ ] Installation instructions
-- [ ] Environment variable names (never their secret values)
-- [ ] Instructions to run locally
-- [ ] Deployment links
-- [ ] Screenshots
-- [ ] Known limitations
-- [ ] Future improvements
+## Technologies and Platforms
+- React.js
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Vercel
+- Render
+- GitHub
 
-## Final submission checklist
-- [ ] Complete source code
-- [ ] GitHub repository
-- [ ] Live frontend URL
-- [ ] Live backend/API URL where applicable
-- [ ] Working database integration
-- [ ] Final README
-- [ ] API documentation
-- [ ] Architecture diagram
-- [ ] Database design
-- [ ] Testing checklist
-- [ ] Postman collection
-- [ ] Evidence of major test cases
-- [ ] Project demonstration
-- [ ] Short technical explanation
-- [ ] Major challenges and solutions
-- [ ] Future improvements
+## Planned Deliverables
+1. Live frontend deployment.
+2. Live backend deployment.
+3. Production database connection.
+4. Live application testing.
+5. Deployment screenshots.
+6. Final project progress report in PDF format.
+
+## Conclusion
+Week 4 will complete the project deployment and documentation process. The final application will be tested online before preparing the final submission report.
+
+**Deployment status:** Pending.

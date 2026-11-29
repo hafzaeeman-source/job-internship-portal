@@ -1,18 +1,74 @@
-# AUREX Month 3 Internship Pack
+# CareerConnect – Job & Internship Portal
 
-This folder is organized according to the four-week AUREX Month 3 roadmap.
+## AUREX Month 3 Internship Project
 
-## Folder structure
-- **Week 1 - Planning and Architecture**: choose and analyze the project; prepare architecture, database design, API plan, UI flow and development plan.
-- **Week 2 - Full Stack Development**: implement the React frontend, Express backend, MongoDB database and end-to-end features.
-- **Week 3 - Authentication and Testing**: add authentication, authorization where needed, validation, business logic and tests.
-- **Week 4 - Deployment and Final Submission**: fix issues, deploy, test the live app and prepare documentation and presentation.
+### Project Overview
+CareerConnect is a full-stack Job & Internship Portal developed using the MERN stack. It allows users to explore job opportunities, view job details, and access job posting functionality through user authentication.
 
-## How to use this pack
-1. Choose/confirm one project before filling in the templates.
-2. Complete each week's checklist.
-3. Save your actual code, diagrams, screenshots and evidence in the relevant week folder.
-4. Update the project README and GitHub repository regularly.
-5. Do not include real passwords, database credentials, JWT secrets or API keys in this folder or GitHub.
+## Technology Stack
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+- JavaScript
+- CSS
+- JWT Authentication
+- Git and GitHub
 
-**Important:** This is a planning and submission scaffold, not a completed application. Fill it with your own implementation and evidence, and make sure you understand the code you submit.
+## Project Structure
+
+```text
+AUREX_Month3/
+│
+├── week-1/
+├── week-2/
+│   ├── backend/
+│   └── frontend/
+│
+├── week-3/
+├── week-4/
+│
+└── README.md
+```
+
+## Weekly Progress
+
+### Week 1 – Project Setup and Fundamentals
+Completed initial project tasks, HTML fundamentals, and Git/GitHub practice.
+
+### Week 2 – Full-Stack Application Development
+Developed the CareerConnect Job & Internship Portal using React, Node.js, Express.js, and MongoDB.
+
+Main features:
+- Job listings
+- Job details
+- Search and filtering
+- Job posting
+- CRUD API integration
+
+### Week 3 – Authentication and Advanced Features
+Implemented:
+- User registration
+- User login
+- Password hashing
+- JWT authentication
+- Protected backend routes
+- Logout functionality
+- Login protection for job posting
+
+### Week 4 – Deployment and Final Documentation
+Preparing the application for:
+- Vercel frontend deployment
+- Render backend deployment
+- Live application testing
+- Final documentation and screenshots
+
+## GitHub Repository
+https://github.com/hafzaeeman-source/job-internship-portal
+
+## Deployment Links
+- Frontend: To be added after Vercel deployment.
+- Backend: To be added after Render deployment.
+
+## Project Status
+Development and local testing completed for the main application features. Deployment and final live testing are pending.
